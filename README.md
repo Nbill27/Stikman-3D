@@ -51,3 +51,9 @@ See `PROOF.md`. In short:
 
 ## Credits
 The style comes from the stick-figure story Shorts on YouTube. This is an independent rebuild with free tools: the characters, stories, scripts and code are our own, and no other channel's videos, characters or assets are included. The drawings in `kit/art_v3b/` were made for this kit, from the prompts in `kit/art_v3b/SOURCES.md`.
+
+## Support
+
+If this kit helps you, you can support the work by scanning this QRIS code:
+
+<p align="center"><img src="qr_gua.webp" alt="QRIS Elbilll" width="320"></p>
